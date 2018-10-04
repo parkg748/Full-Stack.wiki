@@ -5,7 +5,7 @@
       1: {
         id: 1,
         username: "parkg748",
-        password_digest: "fh8hffhcrqhfg4ry23hfneiuvfre,
+        password_digest: "fh8hffhcrqhfg4ry23hfneiuvfre",
         session_token: "fwhu9fh24hrh2fncuifnwufnwf"
       }
     },
